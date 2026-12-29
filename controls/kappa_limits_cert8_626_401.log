@@ -1,0 +1,21 @@
+== ktlo: 8483630/1000000 141/25 5
+first: REJECTED
+VERDICT: REJECT (checks 10 to 12, in the numbering of deficit.md: (24) fails)
+== kthi: 8483632/1000000 141/25 5
+first: ACCEPTED
+least margin 7.512363062102489e-5 at word 914221 (bit i = 1: spin -1 at site i, shell sites lexicographic)
+VERDICT: ACCEPT [536 s, 3 threads]
+== k1lo: 849/100 5634553/1000000 5
+first: REJECTED
+VERDICT: REJECT (checks 10 to 12, in the numbering of deficit.md: (25) fails for beta = 1)
+== k1hi: 849/100 5634554/1000000 5
+first: ACCEPTED
+least margin 7.512363062102489e-5 at word 914221 (bit i = 1: spin -1 at site i, shell sites lexicographic)
+VERDICT: ACCEPT [528 s, 3 threads]
+== k2lo: 849/100 141/25 4994984/1000000
+first: REJECTED
+VERDICT: REJECT (checks 10 to 12, in the numbering of deficit.md: (25) fails for beta = 2)
+== k2hi: 849/100 141/25 4994985/1000000
+first: ACCEPTED
+least margin 7.512363062102489e-5 at word 914221 (bit i = 1: spin -1 at site i, shell sites lexicographic)
+VERDICT: ACCEPT [533 s, 3 threads]

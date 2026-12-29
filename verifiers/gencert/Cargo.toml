@@ -1,0 +1,18 @@
+[package]
+name = "gencert"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+flagcert = { path = "../flagcert" }
+longcert = { path = "../longcert" }
+diagcert = { path = "../diagcert" }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+rayon = "1"
+
+[profile.release]
+opt-level = 3
+overflow-checks = true

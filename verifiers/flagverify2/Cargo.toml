@@ -1,0 +1,18 @@
+[package]
+name = "flagverify2"
+version = "0.1.0"
+edition = "2021"
+description = "Second verifier for `flagcert 1` files, written from sections 2-4 of numerics/flagcert.md only"
+
+[dependencies]
+num-bigint = "0.4"
+num-integer = "0.1"
+num-rational = "0.4"
+num-traits = "0.2"
+
+[profile.release]
+opt-level = 3
+debug-assertions = false
+overflow-checks = true
+
+[workspace]

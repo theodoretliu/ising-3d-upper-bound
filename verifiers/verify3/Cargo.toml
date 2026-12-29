@@ -1,0 +1,29 @@
+[package]
+name = "verify3"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "verify3"
+path = "src/main.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-integer = "0.1"
+num-traits = "0.2"
+rayon = "1"
+
+[profile.release]
+opt-level = 3
+overflow-checks = true
+debug-assertions = false
+
+[profile.test]
+opt-level = 3
+overflow-checks = true
+
+[workspace]

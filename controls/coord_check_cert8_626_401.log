@@ -1,0 +1,25 @@
+3fbcb26ee9aa99ecdcf39b4a42953b588972f4e8e0a90ce2887b49eb7f40e4bf  c626.txt
+55658 lines 1209 H claim 3 40000 r 626 401 dropped/changed line 31240
+2324 R lines, sum |l| = 587967047035072 changed line 33980
+157 E lines, largest coefficient 47440484687066 line 34141 set 3,0,0
+c626: first least margin +7.512363062e-5 at word 0df32d ACCEPTED || second least margin 7.512363062102489e-5 at word 914221 VERDICT: ACCEPT [460 s, 5 threads]
+k626_claim: first least margin +7.512363062e-5 at word 0df32d REJECTED || second least margin 7.512363062102489e-5 at word 914221 VERDICT: REJECT (check 8: 4194304 words below the claim)
+k626_r: first  REJECTED || second  VERDICT: REJECT (check 6)
+k626_dropH: first least margin -3.994258189e3 at word 0d3321 REJECTED || second  VERDICT: REJECT (check 6)
+k626_Hcoef: first least margin -5.885826724e2 at word 079a66 REJECTED || second  VERDICT: REJECT (check 6)
+k626_Rsign: first least margin -1.184938301e3 at word 078b47 REJECTED || second  VERDICT: REJECT (check 6)
+k626_Rdrop: first least margin -5.924691089e2 at word 078b47 REJECTED || second  VERDICT: REJECT (check 6)
+k626_xinB: first  REJECTED || second  VERDICT: REJECT (check 16: R line 2211: x lies in B)
+k626_Esign: first least margin -7.900093091e2 at word 01e49e REJECTED || second  VERDICT: REJECT (check 6)
+k626_Edrop: first  REJECTED || second  VERDICT: REJECT (check 2: P1(0) <= 0)
+k626_Eneg: first  REJECTED || second  VERDICT: REJECT (check 17: E line 47: a site with x1 < 0)
+k626_Epar: first  REJECTED || second  VERDICT: REJECT (check 17: E line 47: sets of different parity)
+second, exact coefficients: least margin 7.513372164175366e-5 at word 914221 VERDICT: ACCEPT [738 s, 3 threads]
+R lines direct: RESULT: equal in all cases
+E lines direct:
+torus 9, seed 41203: 157 E lines, 42025 ordered pairs of sets, 1123 classes changed: left 2128653661588748592, right 2128653661588748592: EQUAL; without the second part: different; one class dropped: 
+torus 9, seed 77951: 157 E lines, 42025 ordered pairs of sets, 1123 classes changed: left 1473199373885517839, right 1473199373885517839: EQUAL; without the second part: different; one class dropped: 
+RESULT: equal in all cases
+FLIPGEN c626.txt: 2324 lines, random couplings and fields (seed 41203), systems of 10 to 14 spins; right rule: residue 0 at 2324; residue 0 of the wrong rules: c_3 sign 0, one set left out 0, distance
+FLIPGEN ok
+  24 ok

@@ -1,0 +1,5 @@
+cl_c626.log:14689
+cl_c626_noR.log:14689
+torus 9, seed 41203, 2324 lines, 6284 classes: left 5.669223252690e+01, equal: True; with the sign of the largest class changed: difference -3.19e+00
+torus 9, seed 77951, 2324 lines, 6284 classes: left 4.724952022591e+01, equal: True; with the sign of the largest class changed: difference -7.81e+00
+RESULT: equal in all cases
