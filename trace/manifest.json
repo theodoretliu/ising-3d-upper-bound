@@ -1,0 +1,321 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90692",
+  "models": [
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code",
+  "started": "2026-12-27T21:05:26Z",
+  "ended": "2026-12-29T06:26:39Z",
+  "events": 23499,
+  "events_with_time": 23499,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Work from 14 to 26 December 2026, which led to the earlier bound 0.22880: no session records of it were available.",
+    "Everything after 2026-12-29T06:27:00Z, shortly after the submission was posted (06:19:05Z).",
+    "32 commands and 33 outputs concerning another, unpublished project of the owner, and sentences about it (62 places), nearly all in the first ten minutes; each place is marked. The published paper read there is R. Wang, hexagon:2612.09073.",
+    "A separate statistical (Monte Carlo) study of the same critical point, 28 to 29 December, which the submitted result does not use: 406 entries of three subagents, 75 messages, and lines about it elsewhere; each place is marked. Monte Carlo checks made for the certificate work are kept.",
+    "Model reasoning.",
+    "Harness records: settings, tool and skill lists, system reminders, usage counters.",
+    "Lines of command output about unrelated projects and processes, and a list of the owner's other sessions; each place is marked.",
+    "Names, accounts, e-mail addresses, home paths and machine names of the owner and a collaborator, replaced by placeholders. The author R. Wang is named as in the submission.",
+    "1033 repeated deliveries of messages and notifications within one session file; the first copy is kept.",
+    "Long outputs that Claude Code itself had shortened appear as it showed them to the model. Images are marked as omitted."
+  ],
+  "removed": {
+    "email": 1096,
+    "home directory": 5,
+    "unrelated project line": 30,
+    "unrelated process line": 144,
+    "collaborator": 286,
+    "remote machine": 34,
+    "chat link": 63,
+    "project slug": 3743,
+    "other home folder": 39,
+    "statistical label": 1,
+    "home path": 14437,
+    "other project name": 3,
+    "machine name": 0,
+    "owner name": 6124,
+    "owner account": 90,
+    "org account": 53,
+    "github id": 1,
+    "passages withheld": 62,
+    "tool calls withheld": 32,
+    "tool outputs withheld": 33,
+    "statistical study: passages": 450,
+    "statistical study: messages": 75,
+    "statistical study: events": 406
+  },
+  "sources": [
+    {
+      "file": "7ff77cd7-03c1-4a1a-bd9c-bf6b16081013.jsonl",
+      "sha256": "b05185037f42dcc516a87536167151a3ef9aecbf90a60925de168961acc7a53f",
+      "records": 27682
+    },
+    {
+      "file": "agent-a2866bfcd027eafa0.jsonl",
+      "sha256": "a9860d62b2b82cc196007a672a487590cdb55ff4637fc054e94e28f7eb5a932f",
+      "records": 3720
+    },
+    {
+      "file": "agent-a6cebf2ef90e6fe12.jsonl",
+      "sha256": "719f7a9b12f01650fe583ff278b4f0a9d3f92f090fb481c635b282436038d516",
+      "records": 2981
+    },
+    {
+      "file": "agent-a99ecd73728fcaeed.jsonl",
+      "sha256": "d7d7f2089c68c7015132cb42f6f8c249983cfe36220a23f95099d98d303564b8",
+      "records": 6270
+    },
+    {
+      "file": "agent-aadab1f5e0c27f465.jsonl",
+      "sha256": "4f288566f73ed2338321c96612691186e7b2eb6a1c56be2443403422d43f6a64",
+      "records": 551
+    },
+    {
+      "file": "agent-ab6feb24577a8af9f.jsonl",
+      "sha256": "8e9ac9b319087364e8580821ea368642a9f8d2c2f83635a975d6699bbcd59161",
+      "records": 242
+    },
+    {
+      "file": "agent-ad78213e887aeb3da.jsonl",
+      "sha256": "c99a4d34d8af82dbd78fceeca3dc7e18fc48aba3da26dc7341422576f5ddaabe",
+      "records": 431
+    },
+    {
+      "file": "agent-ae5c3106fe98656a2.jsonl",
+      "sha256": "0f121c66c9c9ec964541e1f75771c66d2109ae270a6a4be8179f4d52bc69f81f",
+      "records": 2391
+    },
+    {
+      "file": "agent-a0f6682bf3d542b7a.jsonl",
+      "sha256": "28cda1b6724b4861a02a5cf7d3c6be326720070080cd1f622f96cb6016687e63",
+      "records": 406
+    },
+    {
+      "file": "agent-a1997210e23f85094.jsonl",
+      "sha256": "3e3b5d923d04f32bf21df201fd25f9945e0921e19f035d9973e56347f003e5eb",
+      "records": 522
+    },
+    {
+      "file": "agent-ab4d1d5e2a027f932.jsonl",
+      "sha256": "1daea8987143079e80304b41e657645b846e0fea8f33ca0180e277f7fbb14534",
+      "records": 32
+    },
+    {
+      "file": "agent-a5ef14a4bd5ab9a03.jsonl",
+      "sha256": "58dc85900537b9993588ccb8b0f1009d57bf4dc69c43f53821b2de3dadff6726",
+      "records": 53
+    },
+    {
+      "file": "agent-a239da71e0ae26710.jsonl",
+      "sha256": "6290ddc7c521bd12ee3ce6a0f1e76bdd99ebe3e7860348d03c97d51d2b9ed502",
+      "records": 28
+    },
+    {
+      "file": "agent-a40d4fabec4d0dead.jsonl",
+      "sha256": "40cee0ff5e7ab64a12c5b13cb9d87406dba7f159228e3393cb9686e36245d320",
+      "records": 622
+    },
+    {
+      "file": "agent-a936f5c134b7e7003.jsonl",
+      "sha256": "a0a916a4155eca0975caa1aed07c479f82020cbf8f7504c09036f778670af1a2",
+      "records": 485
+    },
+    {
+      "file": "agent-a98bca10b626be00d.jsonl",
+      "sha256": "17bd884815668c639f00b7025b2e84336740eedea310a14afc7f21ff701e7209",
+      "records": 192
+    },
+    {
+      "file": "agent-aa7f4eb3013c4ce74.jsonl",
+      "sha256": "1a22d21ab33b97759abc6fc55b3ede49dfd585848171ef2e47e640ae4dfec193",
+      "records": 333
+    },
+    {
+      "file": "agent-aae8df941b26c03ee.jsonl",
+      "sha256": "d1b0e672082f52cb27a80772a809deb7c5570c859bc78d5828bd1447fc68b055",
+      "records": 687
+    },
+    {
+      "file": "agent-ab827d933e30b71db.jsonl",
+      "sha256": "c440b71b20e2e606cbac480375fdeade58c04ef5e4f34f7c667850096d1f5fe8",
+      "records": 377
+    },
+    {
+      "file": "agent-abc45413aaffd2af6.jsonl",
+      "sha256": "36bdc26490585d53ef84f746039dfb4468cbc15bcf94621fa212730c8fdf1088",
+      "records": 1679
+    },
+    {
+      "file": "agent-ac9a1fb48c869d5d7.jsonl",
+      "sha256": "c1fac9a154c96d5e6920d267cff69ac68208f522d373a7a6a5ca34ed47c4e9ce",
+      "records": 3643
+    },
+    {
+      "file": "agent-ad1a63954ca2cc249.jsonl",
+      "sha256": "49a2189ea4655bc6044eebc1d17dd56889c247326ab6c420e6cfc1b864bbfb27",
+      "records": 171
+    },
+    {
+      "file": "agent-ae6dfa77e566197a2.jsonl",
+      "sha256": "ab48b7ee0690f8178c34e9dcaf4ba23874140b47533ddd9999f0bddf145827be",
+      "records": 4647
+    },
+    {
+      "file": "agent-a3d91a0004b956789.jsonl",
+      "sha256": "7244dd4b36ef2381996d5a22a2ffdba40822707825ffca7dc64edad5897532cb",
+      "records": 163
+    },
+    {
+      "file": "agent-a73567e43f7884d00.jsonl",
+      "sha256": "8f3689ae10251fd071afe8cd7442638576456cb876f96aa53117e83752a6d98c",
+      "records": 246
+    },
+    {
+      "file": "agent-a059e872e56b6617a.jsonl",
+      "sha256": "bd4036b0e2118eb6fbb4906d4f62866a15b0428a1880f55d1989bb485b356c97",
+      "records": 2256
+    },
+    {
+      "file": "agent-a2130dead2e473ffc.jsonl",
+      "sha256": "73e244f8c82faf286f942e895efa83da0710a2ba4612885dc18262a4fbdbaa5a",
+      "records": 557
+    },
+    {
+      "file": "agent-a45b98224a4a78899.jsonl",
+      "sha256": "39561141e313edfe855808d7ed606d6729a88a18131af3a0f9ea2abac4886dbb",
+      "records": 332
+    },
+    {
+      "file": "agent-a5d7278784abf5157.jsonl",
+      "sha256": "01947f500151edbeb2be4b07fbae4c26cb03be67d8031850e3d309ba301ec5bf",
+      "records": 427
+    },
+    {
+      "file": "agent-ae983b62afcfd5a7c.jsonl",
+      "sha256": "bd673378389d7ae31de32ac75f748f17ab06d3f54ae02d4a12754da433f3e32a",
+      "records": 129
+    },
+    {
+      "file": "agent-a052ce075aa7184ac.jsonl",
+      "sha256": "c8de709425f3aff79d39416b31d95a14dff80312b920c30972d4fccfc45dc499",
+      "records": 46
+    },
+    {
+      "file": "agent-af7874db73b459af4.jsonl",
+      "sha256": "6e75b85b6d359c51b64ab1072f6b528ddae5c877a0020a37cdc1ad47a5a37a73",
+      "records": 54
+    },
+    {
+      "file": "agent-a95892e62b5a9c884.jsonl",
+      "sha256": "48f5c15458e94b74cee62e29d1daa46e7ce9ae8db4a24f43907098d07e61b15d",
+      "records": 102
+    },
+    {
+      "file": "agent-a88c8d2f0338bb2f1.jsonl",
+      "sha256": "b90fb6e9e0bb1cca3592b0396fe70b618b2c52259cbf0e12f1b8551237d96caf",
+      "records": 122
+    },
+    {
+      "file": "agent-aca57298720d844ce.jsonl",
+      "sha256": "08b68a9cae210026f3beeaa058d67965dee6c39d0a50323065560525649977ab",
+      "records": 328
+    },
+    {
+      "file": "agent-a03156c8aea351849.jsonl",
+      "sha256": "bb014ef522b8e3fa9d010537b098f9fc0cc771b2f864219e884cc58ac9959f42",
+      "records": 266
+    },
+    {
+      "file": "agent-a9df3b7adb1dfdcab.jsonl",
+      "sha256": "9085433b83d3aa4925cbcc73a84d8a4ecaf35afcb3e8f1fe5762788c9ea0f796",
+      "records": 903
+    },
+    {
+      "file": "agent-a44e4a42816c2d3f9.jsonl",
+      "sha256": "1ba42cee7dd1d61c41a05358df6d2f40b84407d3318edd9a191672c3b8e2110f",
+      "records": 255
+    },
+    {
+      "file": "agent-aa10306d8dde0aaf7.jsonl",
+      "sha256": "b242863cc39f4f214071e54bd58fcd62b3286617c353d8c018ce75a1d3ab2011",
+      "records": 873
+    },
+    {
+      "file": "agent-a0742d45cd44f1814.jsonl",
+      "sha256": "6cdb3b05b027aa15ccf718669f224561e46cacf681ddae6db876be27ce86100e",
+      "records": 37
+    },
+    {
+      "file": "agent-a2f7f2f3f2be02fc5.jsonl",
+      "sha256": "21d7322aa04c783372fd46641834dc634cad9208c3249592769555303cabef29",
+      "records": 92
+    },
+    {
+      "file": "agent-a520dffdfdd9c5a9a.jsonl",
+      "sha256": "8aa8b2bf97f6350b0f37efd86c9cec4ec052a1f01d6d9d4c057642a43545d709",
+      "records": 284
+    },
+    {
+      "file": "agent-aa7fcc3ee579678c0.jsonl",
+      "sha256": "c92112cdf504a0350cb6829e503425b0c60e8b4da2202c0c9273ea108edae389",
+      "records": 471
+    },
+    {
+      "file": "agent-ad1db392458feff4f.jsonl",
+      "sha256": "ea8c6d2bdd89990379e1fe5196887997b1f15862a868f901dd3b5fb822da5a97",
+      "records": 312
+    },
+    {
+      "file": "agent-aed52eaddb869de48.jsonl",
+      "sha256": "c2ace0b06f643c8ea52cfe2bcb63c87f74270d35e0f14498bdea0d042a1bbd59",
+      "records": 54
+    },
+    {
+      "file": "agent-aadbfce6513f569aa.jsonl",
+      "sha256": "8c7895d48ef508b99e2a2553ddf428a260792f9f31428fa3992ab64862dfa74e",
+      "records": 310
+    },
+    {
+      "file": "agent-ab7dd8d0ba20abe47.jsonl",
+      "sha256": "6540e56e9fbcf2c07245442a36e1a218ad19e570ac9b2497db8d234c4d512e0b",
+      "records": 505
+    },
+    {
+      "file": "agent-acb3ca2e2de5b9787.jsonl",
+      "sha256": "d272b0c9664de1f8281a80d7c339889f50faf4bf7f5fe0aec6f5129c1c02c3b8",
+      "records": 246
+    },
+    {
+      "file": "agent-a2ffe26baf6ea74e8.jsonl",
+      "sha256": "f2022b7f2249707c3b1f0501129e1978fef9dc4b6214f4a4cd0c901d82281194",
+      "records": 177
+    },
+    {
+      "file": "agent-a564098d802c67c07.jsonl",
+      "sha256": "184581e48e48c9a26921efaf104b6f1571cfd6a2539f6f6901d44d56bd99cbc0",
+      "records": 317
+    },
+    {
+      "file": "agent-a64ed6b6663f91cce.jsonl",
+      "sha256": "08ab9d0d772c83ec40e829ab9b9898450e422ed500a071f7068d89d5e8fb4190",
+      "records": 533
+    },
+    {
+      "file": "agent-a849b7c5698ee1bde.jsonl",
+      "sha256": "9d5ab8c3ee9cbbd8806ad87466291b3e9cc23b92267001d5b58beeb8ee8e0566",
+      "records": 210
+    },
+    {
+      "file": "agent-adb15d24401135931.jsonl",
+      "sha256": "953f389a3598fa02f6003580e1405e22ab0bc2a52c75f3019ea4239b5c862c3e",
+      "records": 175
+    }
+  ]
+}
